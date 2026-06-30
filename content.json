@@ -1,0 +1,97 @@
+{
+  "profile": {
+    "name": "Iyappan K",
+    "role": "Digital Marketing Executive",
+    "tagline": "Fresher",
+    "summary": "Enthusiastic digital marketing fresher with a strong grip on SEO, social media, content strategy, email marketing and analytics. I turn data into decisions and clicks into customers — eager to bring that energy to a forward-thinking team.",
+    "email": "iyappansabari587@gmail.com",
+    "phone": "8778325682",
+    "location": "Tenkasi - 627808, Tamil Nadu",
+    "linkedin": "https://linkedin.com/in/iyappan-k-378036330",
+    "photo": "assets/profile.png",
+    "resume": "assets/Iyappan_K_Resume.pdf",
+    "status": "Fresher — Actively seeking my first role"
+  },
+  "stats": [
+    { "value": "3", "suffix": "+", "label": "Months hands-on training" },
+    { "value": "6", "suffix": "+", "label": "Marketing tools mastered" },
+    { "value": "100", "suffix": "%", "label": "Campaign-ready" }
+  ],
+  "skills": [
+    { "icon": "🔍", "name": "Search Engine Optimization", "tag": "SEO", "level": 85 },
+    { "icon": "📱", "name": "Social Media Marketing", "tag": "SMM", "level": 88 },
+    { "icon": "📊", "name": "Google Analytics & Search Console", "tag": "Analytics", "level": 78 },
+    { "icon": "✍️", "name": "Content & Copywriting", "tag": "Content", "level": 82 },
+    { "icon": "🎯", "name": "Google Ads / PPC", "tag": "PPC", "level": 75 },
+    { "icon": "📧", "name": "Email Marketing", "tag": "Mailchimp / HubSpot", "level": 80 },
+    { "icon": "📣", "name": "Facebook & Instagram Ads", "tag": "Meta Ads", "level": 76 },
+    { "icon": "🧭", "name": "Keyword & Competitor Research", "tag": "Research", "level": 84 },
+    { "icon": "🔗", "name": "On-Page & Off-Page SEO", "tag": "SEO", "level": 80 },
+    { "icon": "🎨", "name": "Canva / Graphic Design", "tag": "Design", "level": 70 },
+    { "icon": "🧩", "name": "WordPress / Blog Management", "tag": "CMS", "level": 72 },
+    { "icon": "🎬", "name": "YouTube & Video Marketing", "tag": "Video", "level": 65 }
+  ],
+  "experience": [
+    {
+      "icon": "🚀",
+      "title": "Digital Marketing Trainee",
+      "place": "Big Learn Institute, Trichy",
+      "period": "3 Months Training",
+      "points": [
+        "Performed SEO audits and on-page optimization — meta tags, keyword placement, internal linking.",
+        "Created and scheduled social content across Facebook, Instagram and LinkedIn for simulated brand campaigns.",
+        "Conducted keyword research with Google Keyword Planner and Ubersuggest to plan content strategy.",
+        "Designed ad creatives in Canva and drafted copy for Facebook & Google Ads campaigns.",
+        "Analyzed traffic and user behaviour using Google Analytics dashboards.",
+        "Drafted email campaigns and newsletters in Mailchimp, focused on open-rate optimization."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "icon": "📈",
+      "title": "Brand Awareness & Social Media Campaign",
+      "category": "SEO · Paid Ads · Social · Analytics",
+      "description": "End-to-end digital marketing strategy built from the ground up — competitor research, SEO, paid ads, social content and weekly performance reporting.",
+      "points": [
+        "Conducted market and competitor analysis to identify target audience and content gaps.",
+        "Planned and executed an SEO strategy: keyword mapping, meta optimization, blog content.",
+        "Set up and managed a simulated Google Ads campaign with defined budget and bidding strategy.",
+        "Designed social posts and tracked engagement metrics across platforms.",
+        "Generated weekly performance reports using Google Analytics and presented insights."
+      ],
+      "tags": ["SEO", "Google Ads", "Social Media", "Google Analytics"]
+    }
+  ],
+  "education": [
+    {
+      "icon": "🎓",
+      "degree": "B.E. Computer Science and Engineering",
+      "school": "CARE College of Engineering, Tiruchirappalli",
+      "period": "Expected 2026",
+      "detail": "CGPA 7.3"
+    },
+    {
+      "icon": "🏫",
+      "degree": "Senior Secondary (Class 12)",
+      "school": "State Board, Tamil Nadu",
+      "period": "2022",
+      "detail": "71.4%"
+    },
+    {
+      "icon": "🏫",
+      "degree": "Secondary School (Class 10)",
+      "school": "State Board, Tamil Nadu",
+      "period": "2020",
+      "detail": "65.2%"
+    }
+  ],
+  "certificates": [
+    {
+      "icon": "🏆",
+      "title": "Digital Marketing Fundamentals",
+      "issuer": "Google Digital Garage (Certified)",
+      "detail": "Big Learn Institute, Trichy · 3 Months — SEO, SEM, Social Media Marketing, Content Strategy, Email Marketing, Google Analytics, campaign execution."
+    }
+  ]
+}
